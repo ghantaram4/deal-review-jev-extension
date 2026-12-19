@@ -1,0 +1,23 @@
+{
+  "repository_name": "deal-review-jev-extension",
+  "github_owner": "ghantaram4",
+  "module": "deal_review",
+  "demo_arguments": [
+    "review"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "95eae2208d8c6e86da2e8b038df245bf704a8ee0",
+  "description": "Offline deal-routing contract preserving every human-review requirement across simulated Jev decisions. No real vendor calls or loan approvals.",
+  "topics": [
+    "python",
+    "offline",
+    "human-in-the-loop",
+    "workflow",
+    "sqlite",
+    "synthetic-data"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 10
+}
